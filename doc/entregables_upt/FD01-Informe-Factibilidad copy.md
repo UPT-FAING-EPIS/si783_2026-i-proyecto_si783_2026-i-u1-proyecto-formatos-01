@@ -5,7 +5,6 @@
 
 ![logo UPT](./media/logo-upt.png)
 
-
 **UNIVERSIDAD PRIVADA DE TACNA**
 
 **FACULTAD DE INGENIERÍA**
